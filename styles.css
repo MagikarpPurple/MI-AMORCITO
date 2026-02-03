@@ -1,0 +1,56 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: #ffd6df;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+.card {
+  background: white;
+  padding: 30px 40px;
+  border-radius: 20px;
+  text-align: center;
+  cursor: pointer;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.heart {
+  font-size: 40px;
+}
+
+.timer {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #ff5a7a;
+}
+.floating-heart {
+  position: fixed;
+  bottom: -50px;
+  animation: floatUp 4s linear;
+  opacity: 0.8;
+  pointer-events: none;
+}
+
+@keyframes floatUp {
+  0% {
+    transform: translateY(0);
+    opacity: 0.8;
+  }
+  100% {
+    transform: translateY(-110vh);
+    opacity: 0;
+  }
+}
+
